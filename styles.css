@@ -1834,7 +1834,13 @@ ol {
   }
 
   .hero-credentials {
+    flex-direction: column;
+    gap: 0.1rem;
     font-size: 0.66rem;
+  }
+
+  .hero-credentials span:not(:last-child)::after {
+    content: none;
   }
 
   .credential-value {
