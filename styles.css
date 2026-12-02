@@ -440,18 +440,6 @@ ol {
   font-weight: 500;
   letter-spacing: -0.035em;
   line-height: 0.92;
-  text-wrap: balance;
-}
-
-.hero h1 span,
-.hero h1 em {
-  display: block;
-}
-
-.hero h1 em {
-  color: var(--green);
-  font-style: italic;
-  font-weight: 400;
 }
 
 .hero-credentials {
@@ -575,24 +563,6 @@ ol {
   font-size: 0.62rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-}
-
-.portrait-badge {
-  position: absolute;
-  z-index: 2;
-  bottom: 1.2rem;
-  left: 1.2rem;
-  padding: 0.55rem 0.75rem;
-  border: 1px solid var(--line);
-  background: rgba(250, 248, 244, 0.94);
-  color: var(--green);
-  font-size: 0.55rem;
-  font-weight: 600;
-  letter-spacing: 0.13em;
-  line-height: 1.3;
-  text-transform: uppercase;
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
 }
 
 .portrait-caption {
@@ -1912,7 +1882,6 @@ ol {
   .back-to-top,
   .skip-link,
   .faq-list summary::after,
-  .portrait-badge,
   .site-footer {
     display: none !important;
   }
