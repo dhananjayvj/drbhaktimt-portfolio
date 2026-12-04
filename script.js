@@ -1,6 +1,6 @@
 const PRACTICE_CONFIG = {
   whatsappNumber: "917483514327",
-  upiId: "drbhaktimt@ybl", // TODO: Confirm active UPI ID before pushing
+  upiId: "drbhaktimt@ybl",
   payeeName: "Dr. Bhakti M. Tolamatti",
   feeInr: 250
 };
