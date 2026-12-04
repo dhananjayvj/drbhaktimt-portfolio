@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "slug": "digestion-needs-support",
+    "title": "Eating Healthy, Still Feeling Bloated?",
+    "topic": "Digestive health notes",
+    "author": "Dr. Bhakti M Tolamatti",
+    "handle": "@dr_bhakti_mt",
+    "footerNote": "Educational · General guidance"
+  },
+  "qualityReviewed": false,
+  "palette": {
+    "ink": "#23312D",
+    "inkSoft": "#50605A",
+    "paper": "#F3F0E8",
+    "paperLight": "#FBF9F3",
+    "accent": "#A85F3C",
+    "accentSoft": "#C48762",
+    "highlight": "#BF9545",
+    "shape": "#E5DED0"
+  },
+  "caption": "Eating healthy but still feeling bloated? Your digestion might be trying to tell you something.\n\nIn Ayurveda, digestion and metabolism are understood through Agni—the digestive fire. When Agni is weak or irregular, even nourishing foods may leave you feeling bloated, heavy or off-balance.\n\nThis carousel shares five signs to pay attention to. Notice your patterns, and seek qualified care if symptoms are persistent, severe or concerning.\n\nEducational content · Not personal medical advice.",
+  "instagramCaption": "Eating healthy but still feeling bloated? Your digestion might be trying to tell you something.\n\nHere are five signs to pay attention to:\n• Frequent bloating\n• Heaviness after meals\n• Irregular bowel movements\n• Excessive gas or belching\n• Unpredictable appetite\n\nIn Ayurveda, digestion and metabolism are governed by Agni—your digestive fire. It transforms the food you eat into nourishment and energy.\n\nListen to your body. Understand your Agni. Save this for your next check-in and share it with someone who needs this.\n\nEducational content · Not personal medical advice.\n\n#Ayurveda #Agni #DigestiveHealth #GutHealth #Bloating #AyurvedicWellness #MindfulEating #PreventiveHealth",
+  "sources": [
+    "Ministry of Ayush / WHO Ayurveda terminology project: https://namaste.ayush.gov.in/admin/assets/pdf/WHO_APW_Project_NIA-NonClinical_TERMINOLOGIES_2010.pdf",
+    "Educational content based on traditional Ayurvedic concepts; symptoms that are persistent, severe or concerning should be assessed by a qualified healthcare professional."
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Digestive health notes",
+      "kicker": "5 signs to pay attention to",
+      "title": "Eating healthy,\nbut still\nfeeling bloated?",
+      "subtitle": "Your digestion might be trying to tell you something.",
+      "lede": "Swipe through for five patterns worth noticing.",
+      "motif": "leaf",
+      "altText": "Cream carousel cover asking, Eating healthy, but still feeling bloated? It says your digestion might be trying to tell you something and introduces five signs to notice."
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Signs your digestion needs support",
+      "headline": "Start with how you feel after eating.",
+      "intro": "Two common patterns can show up even after light meals.",
+      "cards": [
+        { "label": "01", "title": "Frequent bloating", "body": "Feeling overly full or tight soon after eating—even after light meals." },
+        { "label": "02", "title": "Heaviness", "body": "A sluggish, weighed-down feeling that stays for hours after a meal." }
+      ],
+      "altText": "Dark green slide describing frequent bloating and heaviness as two signs that digestion may need support."
+    },
+    {
+      "type": "cards",
+      "eyebrow": "Signs your digestion needs support",
+      "headline": "Notice the patterns, not just one day.",
+      "intro": "Three more signals may be worth paying attention to.",
+      "cards": [
+        { "label": "03", "title": "Irregular bowel movements", "body": "Constipation, loose stools, or repeated urges to go." },
+        { "label": "04", "title": "Gas or belching", "body": "Burps or gas that appears regularly after meals." },
+        { "label": "05", "title": "Unpredictable appetite", "body": "Very hungry one day, barely hungry the next." }
+      ],
+      "altText": "Dark green slide describing irregular bowel movements, excessive gas or belching, and unpredictable appetite as three further signs."
+    },
+    {
+      "type": "editorial",
+      "eyebrow": "An Ayurvedic lens",
+      "headline": "Agni is your digestive fire.",
+      "body": "In Ayurveda, digestion and metabolism are governed by Agni. It transforms the food you eat into nourishment and energy.",
+      "quote": "When Agni is weak or irregular, even healthy foods may leave you bloated or heavy.",
+      "note": "Agni is a traditional Ayurvedic concept—not a modern lab measurement.",
+      "motif": "sunArc",
+      "altText": "Educational slide explaining Agni as the Ayurvedic concept of digestive fire that transforms food into nourishment and energy."
+    },
+    {
+      "type": "closing",
+      "eyebrow": "Your next check-in",
+      "headline": "Don’t just focus on what you eat.",
+      "body": "Pay attention to how your body digests it.\n\nSave this for your next check-in · Share with someone who needs this",
+      "cta": "Listen to your body. Understand your Agni.",
+      "disclaimer": "Educational content · Not personal medical advice",
+      "motif": "leaf",
+      "altText": "Closing slide saying, Don’t just focus on what you eat. Pay attention to how your body digests it. It ends with Listen to your body. Understand your Agni."
+    }
+  ]
+}
