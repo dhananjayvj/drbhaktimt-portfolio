@@ -22,4 +22,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://drbhakti.online/sitemap.xml
+Sitemap: https://drbhaktimt.online/sitemap.xml
