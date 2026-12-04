@@ -1,4 +1,11 @@
-/* Progressive enhancements: navigation, portrait fallback, scrollspy, reveals */
+const PRACTICE_CONFIG = {
+  whatsappNumber: "917483514327",
+  upiId: "drbhaktimt@ybl", // TODO: Confirm active UPI ID before pushing
+  payeeName: "Dr. Bhakti M. Tolamatti",
+  feeInr: 250
+};
+
+/* Progressive enhancements: navigation, portrait fallback, booking, scrollspy, reveals */
 (() => {
   const root = document.documentElement;
   const header = document.querySelector(".site-header");
@@ -127,6 +134,96 @@
       window.setTimeout(() => target.classList.remove("is-highlighted"), 1800);
     });
   });
+
+  /* Concern cards, WhatsApp booking and direct UPI helper */
+  const bookingLink = document.getElementById("whatsapp-booking-link");
+  const choiceButtons = [...document.querySelectorAll("[data-choice-group][data-choice]")];
+  const selectedChoices = { concern: "Gut & Acidity", window: "Weekday Evening" };
+
+  const updateBookingLink = () => {
+    if (!bookingLink) return;
+    const message = [
+      "Hello Dr. Bhakti, I would like to book an online Ayurvedic consultation.",
+      "",
+      `Primary concern: ${selectedChoices.concern}`,
+      `Preferred window: ${selectedChoices.window}`,
+      "",
+      "Name:",
+      "Location:",
+      "Thank you."
+    ].join("\n");
+    bookingLink.href = `https://wa.me/${PRACTICE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  };
+
+  choiceButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const group = button.dataset.choiceGroup;
+      selectedChoices[group] = button.dataset.choice;
+      choiceButtons
+        .filter((candidate) => candidate.dataset.choiceGroup === group)
+        .forEach((candidate) => candidate.classList.toggle("is-selected", candidate === button));
+      updateBookingLink();
+    });
+  });
+  updateBookingLink();
+
+  document.querySelectorAll("[data-concern]").forEach((card) => {
+    card.addEventListener("click", () => {
+      const concern = card.dataset.concern;
+      const matchingChoice = choiceButtons.find((button) => button.dataset.choiceGroup === "concern" && button.dataset.choice === concern);
+      matchingChoice?.click();
+      document.getElementById("contact")?.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
+    });
+  });
+
+  const upiId = document.getElementById("upi-id");
+  const copyUpi = document.getElementById("copy-upi");
+  const upiPayLink = document.getElementById("upi-pay-link");
+  if (upiId) upiId.textContent = PRACTICE_CONFIG.upiId;
+  if (upiPayLink) {
+    const params = new URLSearchParams({
+      pa: PRACTICE_CONFIG.upiId,
+      pn: PRACTICE_CONFIG.payeeName,
+      am: String(PRACTICE_CONFIG.feeInr),
+      cu: "INR",
+      tn: "Online Ayurveda Consultation"
+    });
+    upiPayLink.href = `upi://pay?${params.toString()}`;
+  }
+  copyUpi?.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(PRACTICE_CONFIG.upiId);
+    } catch {
+      const helper = document.createElement("textarea");
+      helper.value = PRACTICE_CONFIG.upiId;
+      helper.setAttribute("readonly", "");
+      helper.style.position = "fixed";
+      helper.style.opacity = "0";
+      document.body.appendChild(helper);
+      helper.select();
+      document.execCommand("copy");
+      helper.remove();
+    }
+    copyUpi.textContent = "Copied!";
+    window.setTimeout(() => { copyUpi.textContent = "Copy UPI ID"; }, 1800);
+  });
+
+  /* Keep the mobile booking bar out of the hero and contact viewport. */
+  const stickyBookingBar = document.getElementById("sticky-booking-bar");
+  const heroSection = document.getElementById("top");
+  const contactSection = document.getElementById("contact");
+  if (stickyBookingBar && heroSection && contactSection && "IntersectionObserver" in window) {
+    const visibleSections = new Set();
+    const stickyObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) visibleSections.add(entry.target.id);
+        else visibleSections.delete(entry.target.id);
+      });
+      stickyBookingBar.classList.toggle("is-hidden", visibleSections.size > 0);
+    }, { threshold: 0.12 });
+    stickyObserver.observe(heroSection);
+    stickyObserver.observe(contactSection);
+  }
 
   /* Scroll reveal */
   const reveals = [...document.querySelectorAll(".reveal")];

@@ -29,6 +29,722 @@
   --focus: 0 0 0 3px rgba(155, 95, 62, 0.28);
 }
 
+/* ── Conversion and guide hub ─────────────────────────── */
+
+.focus-grid,
+.guide-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--line);
+  background: var(--line);
+}
+
+.focus-card,
+.guide-preview-card {
+  display: flex;
+  min-height: 16rem;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.25rem, 2.4vw, 2rem);
+  border: 0;
+  background: var(--paper);
+  color: var(--ink);
+  text-align: left;
+  text-decoration: none;
+  transition: background var(--ease), transform var(--ease), color var(--ease);
+}
+
+.focus-card {
+  cursor: pointer;
+  font: inherit;
+}
+
+.focus-card:hover,
+.focus-card:focus-visible,
+.guide-preview-card:hover,
+.guide-preview-card:focus-visible {
+  background: var(--sage-stone);
+  color: var(--green-deep);
+  outline: none;
+  transform: translateY(-2px);
+}
+
+.focus-index,
+.guide-card-category {
+  color: var(--copper-ink);
+  font-size: 0.56rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.focus-index {
+  margin-bottom: 2rem;
+}
+
+.focus-card h3,
+.guide-preview-card h3 {
+  max-width: 15ch;
+  margin-top: auto;
+  font-family: var(--serif);
+  font-size: clamp(1.45rem, 2.2vw, 2rem);
+  font-weight: 500;
+  line-height: 1.05;
+}
+
+.focus-card p,
+.guide-preview-card p {
+  margin-top: 0.75rem;
+  color: var(--slate);
+  font-size: 0.78rem;
+  line-height: 1.65;
+}
+
+.focus-link,
+.guide-card-link,
+.section-cta-link,
+.text-link {
+  color: var(--copper-ink);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.focus-link,
+.guide-card-link {
+  margin-top: 1.25rem;
+}
+
+.focus-reassurance {
+  margin-top: 1.3rem;
+  color: var(--slate);
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+.guide-preview-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.guide-preview-card {
+  min-height: 14rem;
+}
+
+.guide-card-category {
+  color: var(--green);
+}
+
+.section-cta-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 0.25rem;
+}
+
+.consultation-card {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.consultation-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.85rem;
+}
+
+.consultation-price-row strong {
+  color: var(--copper-ink);
+  font-family: var(--serif);
+  font-size: 2.5rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.consultation-price-row span {
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.language-badges,
+.choice-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.language-badges {
+  margin-top: 0.85rem;
+}
+
+.language-badges span {
+  padding: 0.3rem 0.55rem;
+  border: 1px solid var(--line);
+  color: var(--green);
+  font-size: 0.62rem;
+  line-height: 1.3;
+}
+
+.deliverable-list {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 1.3rem;
+}
+
+.deliverable-list li {
+  position: relative;
+  padding-left: 1.3rem;
+  color: var(--slate);
+  font-size: 0.76rem;
+  line-height: 1.65;
+}
+
+.deliverable-list li::before {
+  position: absolute;
+  top: 0.1rem;
+  left: 0;
+  color: var(--copper-ink);
+  content: "✓";
+  font-weight: 700;
+}
+
+.consultation-reassurance,
+.payment-note,
+.workshops-intro {
+  color: var(--slate);
+  font-size: 0.7rem;
+  line-height: 1.65;
+}
+
+.consultation-reassurance {
+  margin-top: 1rem;
+}
+
+.process-strip {
+  padding-block: 1.4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.process-strip ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+
+.process-strip li {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.process-strip li span {
+  color: var(--copper-ink);
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.process-strip li strong {
+  color: var(--ink);
+  font-size: 0.66rem;
+  line-height: 1.5;
+}
+
+.booking-widget {
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.choice-group + .choice-group {
+  margin-top: 1.1rem;
+}
+
+.choice-label,
+.payment-title {
+  margin-bottom: 0.55rem;
+  color: var(--green);
+  font-size: 0.57rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.choice-chip,
+.copy-button {
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--slate);
+  cursor: pointer;
+  font-size: 0.65rem;
+  line-height: 1.4;
+  transition: background var(--ease), border-color var(--ease), color var(--ease);
+}
+
+.choice-chip {
+  border-radius: 999px;
+  padding: 0.45rem 0.7rem;
+}
+
+.choice-chip:hover,
+.choice-chip:focus-visible,
+.choice-chip.is-selected {
+  border-color: var(--green);
+  background: var(--green);
+  color: var(--paper);
+  outline: none;
+}
+
+.payment-helper {
+  margin-top: 1.3rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+}
+
+.payment-title span {
+  color: var(--slate);
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.upi-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  margin-top: 0.7rem;
+}
+
+.upi-row code {
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+}
+
+.copy-button {
+  padding: 0.4rem 0.6rem;
+  color: var(--green);
+}
+
+.copy-button:hover,
+.copy-button:focus-visible {
+  border-color: var(--green);
+  outline: none;
+}
+
+.upi-link {
+  display: inline-block;
+  margin-top: 0.85rem;
+  color: var(--copper-ink);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.workshops-card {
+  margin-top: 1.5rem;
+  padding: 1.2rem;
+  border: 1px solid var(--line);
+  background: var(--stone);
+}
+
+.workshops-intro {
+  margin-top: 0.5rem;
+}
+
+.workshop-list {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+.workshop-list li {
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line-strong);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+
+.workshops-card .text-link {
+  display: inline-block;
+  margin-top: 1rem;
+  margin-right: 1rem;
+}
+
+.policy-note {
+  max-width: 62ch;
+  margin-top: 0.4rem;
+  color: var(--slate);
+  font-size: 0.62rem !important;
+  line-height: 1.6 !important;
+}
+
+.sticky-booking-bar {
+  display: none;
+}
+
+/* ── Guide pages ───────────────────────────────────────── */
+
+.guide-page {
+  background: var(--paper);
+}
+
+.guide-main {
+  padding-block: clamp(2rem, 5vw, 4.5rem) clamp(4rem, 8vw, 7rem);
+}
+
+.guide-container {
+  width: min(calc(100% - (2 * var(--gutter))), 920px);
+  margin-inline: auto;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.65rem;
+  color: var(--slate);
+  font-size: 0.65rem;
+  line-height: 1.5;
+}
+
+.breadcrumb a {
+  color: var(--green);
+}
+
+.guide-header {
+  max-width: 760px;
+  margin-top: 3.2rem;
+}
+
+.guide-kicker {
+  color: var(--copper-ink);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.guide-header h1 {
+  margin-top: 0.75rem;
+  font-family: var(--serif);
+  font-size: clamp(3rem, 7vw, 5.8rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+}
+
+.guide-dek {
+  max-width: 56ch;
+  margin-top: 1.2rem;
+  color: var(--slate);
+  font-size: 1.02rem;
+  line-height: 1.8;
+}
+
+.guide-author-box,
+.guide-callout {
+  margin-top: 2rem;
+  padding: 1rem 1.2rem;
+  border-left: 3px solid var(--copper);
+  background: var(--stone);
+}
+
+.guide-author-box strong,
+.guide-callout strong {
+  color: var(--green);
+}
+
+.guide-author-box p,
+.guide-callout p {
+  color: var(--slate);
+  font-size: 0.78rem;
+  line-height: 1.7;
+}
+
+.guide-article {
+  max-width: 760px;
+  margin-top: 3rem;
+}
+
+.guide-section {
+  padding-top: 2.6rem;
+  border-top: 1px solid var(--line);
+}
+
+.guide-section + .guide-section {
+  margin-top: 2.6rem;
+}
+
+.guide-section h2 {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.9rem, 3vw, 2.7rem);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.guide-section h3 {
+  margin-top: 1.5rem;
+  color: var(--green);
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.guide-section p,
+.guide-section li {
+  color: var(--slate);
+  font-size: 0.92rem;
+  line-height: 1.85;
+}
+
+.guide-section p + p,
+.guide-section p + ul,
+.guide-section ul + p,
+.guide-section .guide-grid,
+.guide-section .guide-steps {
+  margin-top: 1rem;
+}
+
+.guide-section ul {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.guide-section ol {
+  padding-left: 1.5rem;
+  list-style: decimal-leading-zero;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+}
+
+.guide-grid.two-col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.guide-grid > div {
+  padding: 1.1rem;
+  background: var(--paper);
+}
+
+.guide-grid h3 {
+  margin-top: 0;
+  font-size: 1.35rem;
+}
+
+.guide-grid p {
+  margin-top: 0.55rem;
+  font-size: 0.8rem;
+  line-height: 1.65;
+}
+
+.guide-steps {
+  display: grid;
+  gap: 1rem;
+  padding-left: 0 !important;
+  list-style: none !important;
+}
+
+.guide-steps li {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  background: var(--paper-light, #fff);
+}
+
+.guide-steps strong {
+  color: var(--green);
+}
+
+.guide-source-list {
+  margin-top: 1rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.guide-source-list a {
+  overflow-wrap: anywhere;
+}
+
+.guide-cta {
+  margin-top: 3rem;
+  padding: clamp(1.4rem, 3vw, 2.2rem);
+  background: var(--green-deep);
+  color: var(--paper);
+}
+
+.guide-cta h2,
+.guide-cta p {
+  color: var(--paper);
+}
+
+.guide-cta p {
+  margin-top: 0.65rem;
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.guide-cta .btn {
+  display: inline-flex;
+  margin-top: 1rem;
+}
+
+.guide-index-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.guide-index-card {
+  display: block;
+  padding: 1.35rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  transition: background var(--ease), border-color var(--ease), transform var(--ease);
+}
+
+.guide-index-card:hover,
+.guide-index-card:focus-visible {
+  border-color: var(--green);
+  background: var(--sage-stone);
+  outline: none;
+  transform: translateY(-2px);
+}
+
+.guide-index-card h2 {
+  margin-top: 0.7rem;
+  font-family: var(--serif);
+  font-size: 1.65rem;
+  font-weight: 500;
+  line-height: 1.05;
+}
+
+.guide-index-card p {
+  margin-top: 0.7rem;
+  color: var(--slate);
+  font-size: 0.78rem;
+  line-height: 1.65;
+}
+
+.guide-index-card span:last-child {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--copper-ink);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.guide-instagram-note {
+  margin-top: 1.4rem;
+  color: var(--slate);
+  font-size: 0.82rem;
+}
+
+@media (max-width: 980px) {
+  .focus-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .guide-preview-grid,
+  .guide-index-grid,
+  .guide-grid,
+  .guide-grid.two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .process-strip ol {
+    grid-template-columns: 1fr;
+  }
+
+  .process-strip li {
+    grid-template-columns: 1.3rem 1fr;
+    align-items: baseline;
+  }
+
+  .process-strip li span {
+    grid-row: span 1;
+  }
+
+  .sticky-booking-bar {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.65rem var(--gutter);
+    border-top: 1px solid var(--line-strong);
+    background: rgba(250, 248, 244, 0.96);
+    box-shadow: 0 -8px 26px rgba(26, 40, 34, 0.08);
+    transition: opacity var(--ease), transform var(--ease);
+  }
+
+  .sticky-booking-bar.is-hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(100%);
+  }
+
+  .sticky-booking-bar span {
+    color: var(--green);
+    font-size: 0.75rem;
+  }
+
+  .sticky-booking-bar .btn {
+    min-height: 38px;
+    padding: 0.55rem 0.85rem;
+    font-size: 0.62rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .focus-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .consultation-price-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .upi-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .workshops-card .text-link {
+    display: block;
+    margin-right: 0;
+  }
+}
+
 *,
 *::before,
 *::after {
