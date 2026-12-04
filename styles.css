@@ -2082,6 +2082,50 @@ ol {
   margin-top: 1.3rem;
 }
 
+.contact-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1.3rem;
+}
+
+.contact-icon {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--green);
+  text-decoration: none;
+  transition: background var(--ease), border-color var(--ease), color var(--ease), transform var(--ease);
+}
+
+.contact-icon:hover,
+.contact-icon:focus-visible {
+  border-color: var(--green);
+  background: var(--green);
+  color: var(--paper);
+  outline: none;
+  transform: translateY(-1px);
+}
+
+.contact-icon svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.contact-icon svg .icon-fill {
+  fill: currentColor;
+  stroke: none;
+}
+
 .contact-social-label {
   margin-bottom: 0.7rem;
   color: var(--slate);
