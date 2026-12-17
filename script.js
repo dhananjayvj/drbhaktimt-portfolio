@@ -1,8 +1,5 @@
 const PRACTICE_CONFIG = {
-  whatsappNumber: "917483514327",
-  upiId: "drbhaktimt@ybl",
-  payeeName: "Dr. Bhakti M. Tolamatti",
-  feeInr: 250
+  whatsappNumber: "917483514327"
 };
 
 /* Progressive enhancements: navigation, portrait fallback, booking, scrollspy, reveals */
